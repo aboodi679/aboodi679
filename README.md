@@ -164,7 +164,7 @@ goal:    Solutions Architect
 
 <div align="center">
 
-<!--QUOTE-->🚀 *Terraform state is sacred. Back it up. — Unknown DevOps Engineer*<!--END_QUOTE-->
+<!--QUOTE-->🚀 *Infrastructure as code is the foundation of DevOps. — Kief Morris*<!--END_QUOTE-->
 
 <br/>
 
